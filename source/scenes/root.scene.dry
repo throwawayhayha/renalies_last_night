@@ -19,11 +19,9 @@ This is a short story from another world. The story from the night preceding tha
 - @disclaim
 
 @start
-on-arrival: {!
-Q.xxx = x;
-// TODO: (stuff)
+on-arrival:{!
 
-Q.xxx = x;
+// variables stuff
 
 !}
 go-to: opening

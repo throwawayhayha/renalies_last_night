@@ -1,4 +1,11 @@
-title: Intro
-subtitle: A new year
+title: Opening
+set-bg: img/wbmap.jpg
+new-page: true
 
-(. . . Stuff about introduction . . .)
+- @intro_1: And the sun has finally set.
+
+@intro_1
+subtitle: Time to prepare for your night shift.
+new-page: true
+
+= An early morning

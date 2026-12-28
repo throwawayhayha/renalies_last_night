@@ -1,0 +1,5 @@
+.DS_Store
+/node_modules
+out/game.json
+out/html/core.js
+package-lock.json
