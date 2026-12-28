@@ -4,15 +4,11 @@ body {
   --content-bg-color: #f3f3f3;
   --text-color: #431;
   --link-color: #900;
-  --link-hover-color: rgba(0, 0, 0, 0.05);
+  --link-hover-color: rgba(255, 0, 0, 0.1);
+  --choice-border-color: #876;
   --unavailable-bg-color: rgba(0, 0, 0, 0.1);
   --unavailable-color: #999;
-  --tab-bg-color: #dedede;
-  --tab-color: #ddd;
-  --tab-hover-color: #ececec;
-  --card-border-color: #ccc; 
-  --card-bg-color: #ddd; 
-  font-family: "Minion Pro", Georgia, serif;
+  font-family: Newsreader, Georgia, serif;
   background-color: var(--bg-color);
   padding: 0;
   line-height: 155%;
@@ -22,14 +18,9 @@ body.dark-mode {
   --bg-color: #000;
   --border-color: #fff;
   --content-bg-color: #242424;
-  --text-color: #efefef;
+  --text-color: #fff;
   --link-color: #ff8080;
-  --link-hover-color: rgba(255, 255, 255, 0.06);
-  --tab-bg-color: #555555;
-  --tab-color: #505050;
-  --tab-hover-color: #242424;
-  --card-border-color: #4c4c4c;
-  --card-bg-color: #3f3f3f;
+  --link-hover-color: rgba(255, 0, 0, 0.1);
 }
 body.dark-mode #content {
   border-style: double;
@@ -302,97 +293,7 @@ blockquote + blockquote.attribution {
 .delete_button {
 }
 
-/*
- * Card stuff for dendrynexus
- * 
- */
-
-ul.decks, ul.hand, ul.pinned-cards {
-  list-style: none;
-  padding-left: 0;
-}
-
-.hand {
-
-}
-
-.pinned-cards {
-
-}
-
-.deck {
-
-}
-
-a.card {
-  display: inline-block;
-  width: 120px;
-  height: 150px;
-  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
-  border: 10px solid var(--card-border-color);
-  margin-bottom: 0.5em;
-  position: relative;
-}
-a.card:hover {
-  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
-  left: -5px;
-  top: -5px;
-}
-div.blank-card {
-  display: inline-block;
-  width: 120px;
-  height: 150px;
-  background-color: var(--card-bg-color);
-  border: 10px solid var(--card-border-color);
-  margin-bottom: 0.5em;
-}
-
-.card-in-hand, .pinned-card, .deck {
-  display: inline-block;
-  position: relative;
-  max-width: 150px;
-  margin-right: 1em;
-  vertical-align: top;
-}
-
-/* TODO: unavailable card */
-.unavailable-card {
-  color: var(--unavailable-color);
-  background-color: var(--unavailable-bg-color) !important;
-  cursor: default !important;
-}
-
-.card-caption {
-  text-align: center;
-  display: block;
-  font-size: 1em;
-}
-
-.card-tooltip {
-  position: absolute;
-  visibility: hidden;
-  width: 150px;
-  max-width: 200px;
-  font-size: 0.9em;
-  z-index: 2;
-  padding: 0.2em;
-  border: 1px solid var(--border-color);
-  background-color: var(--content-bg-color);
-  left: 105%;
-}
-
-.card-img {
-  height: 150px;
-  width: 120px;
-  object-fit: cover;
-}
-
-a.card:focus .card-tooltip, a.card:hover .card-tooltip {
-  visibility: visible;
-  position: absolute;
-}
-
-/* Unlike cards, face images can have different sizes. */
+/* Face images can have different sizes. */
 .face-figure {
   /*vertical-align: top;*/
   display: inline-block;
@@ -495,30 +396,6 @@ img {
   }
   #mid_panel {
       margin: 0 auto;
-  }
-
-  /* cards are smaller on mobile */
-  .card-img {
-    height: 125px;
-    width: 100px;
-  }
-  a.card {
-    width: 100px;
-    height: 125px;
-    border: 8px solid var(--card-border-color);
-    margin-bottom: 0.5em;
-    position: relative;
-  }
-  div.blank-card {
-    width: 100px;
-    height: 125px;
-    border: 8px solid var(--card-border-color);
-    margin-bottom: 0.5em;
-  }
-  .card-in-hand, .pinned-card, .deck {
-    max-width: 120px;
-    margin-right: 1em;
-    vertical-align: top;
   }
 }
 

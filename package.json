@@ -1,24 +1,22 @@
 {
-  "name": " social_democracy_alternate_history",
-  "version": "0.11.1",
-  "description": "Building the game:",
+  "dependencies": {
+    "dendrynexus": "github:aucchen/dendrynexus"
+  },
+  "name": "dendry-game",
+  "description": "This is a starter pack for [Dendry](https://github.com/aucchen/dendry) games. It includes a basic game structure.",
+  "version": "1.0.0",
   "main": "out/html/index.html",
   "scripts": {
     "dendrynexus": "dendrynexus"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://aucchen@github.com/aucchen/social_democracy_alternate_history.git"
-  },
-  "keywords": [],
-  "author": "Autumn Chen",
+  "keywords": [
+    "dendry",
+    "interactive-fiction"
+  ],
+  "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/aucchen/social_democracy_alternate_history/issues"
+    "url": "https://github.com/aucchen/dendry/issues"
   },
-  "homepage": "https://github.com/aucchen/social_democracy_alternate_history",
-  "dependencies": {
-    "dendrynexus": "github:aucchen/dendrynexus",
-    "parliament-svg": "^3.0.0"
-  }
+  "homepage": "https://github.com/smwhr/dendry-starter-pack#readme"
 }

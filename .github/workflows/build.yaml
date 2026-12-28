@@ -37,11 +37,9 @@ jobs:
       - name: Install
         run: npm install
       - name: Build game
-        run: npm run dendrynexus make-html -- --pretty
-      - name: Copy game.json to output
-        run: cp out/game.json out/html/
+        run: npm run dendrynexus make-html
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: 'out/html'
       - name: Deploy to GitHub Pages
