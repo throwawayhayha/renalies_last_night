@@ -1,17 +1,26 @@
 title: Credits
+new-page: true
+go-to: credits_menu
 
+= *Renalie's Final Night*
+
+Quite a few works were used or referenced in the making of this short fanfiction.
 
 @credits_menu
 
 - @image: Image sources
 - @music: Music sources
-- @miscreads: Miscellanous readings
+- @miscreads: Miscellanous inspirations
 - @root: Back
 
 @image
 go-to: credits_menu
 
 = Images
+
+**Vanessa Yue: Lure of the Crimson Dust**, Vanessa Yue【Whicker Butler】(2026). https://www.youtube.com/watch?v=DjY0JHIO9cU.
+
+**Hiyori Renalie: Vengeance of the Sacred Fox**, Hiyori Renalie【Whicker Butler】(2026). https://www.youtube.com/watch?v=uiQRFVw4ML4.
 
 (. . .)
 
@@ -20,13 +29,19 @@ go-to: credits_menu
 
 = Music
 
-(...)
+Darlyne Nightbloom's opening stream BGM.
+
+Hiyori Renalie's opening stream BGM.
+
+Vanessa Yue's opening stream BGM.
+
+(.....)
 
 @miscreads
 go-to: credits_menu
 
 = Miscellanous Source of Inspirations
 
-Lilac Song, Autumn Chen (2023). https://red-autumn.itch.io/lilac-song
+**Lilac Song**, Autumn Chen (2023). https://red-autumn.itch.io/lilac-song
 
 (. . .)

@@ -76,6 +76,8 @@ header h1, header h2 {
 }
 header h1 {
   font-weight: bold;
+  color: rgb(182, 159, 10);
+  text-shadow: rgba(228, 227, 227, 0.75) 1px 1px 1px, rgba(241, 240, 240, 0.815) -1px -1px 2px;
 }
 header h2:before {
   content: "by";

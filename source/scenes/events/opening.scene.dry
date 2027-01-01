@@ -1,11 +1,162 @@
 title: Opening
-set-bg: img/wbmap.jpg
+set-bg: img/theralux_bg.png
 new-page: true
 
-- @intro_1: And the sun has finally set.
+- @intro_1: The sun had finally set.
 
 @intro_1
-subtitle: Time to prepare for your night shift.
+subtitle: It's time to go to work!
 new-page: true
+go-to: thinking_options
 
-= An early morning
+= A Quiet Evening
+
+It is a quiet evening in the Renalie family's manor as you finish off your preparation for tonight's shift. Other servants are nowhere to be seen, while Lady Hiyori is probably still busy inside the training ground. And so, you are currently on your own inside the mansion.
+
+You take a glance at the clock on the wall. It seems like it's still quite a while before your shift begins...
+
+@thinking_options
+
+- @painting: Wander the halls.
+- @song: Play a record.
+- @intro_self: Think about yourself.
+- @prepare: Time for your shift.
+
+@painting
+max-visits: 1
+on-arrival: painting_seen = 1; option_2_seen = 1 if ((song_seen) or (intro_seen))
+go-to: option_painting
+
+The walls are decorated with numerous paintings and pictures. Some of them look aged with their colors visibly dulled; you've heard from other servants that those have been put up since centuries ago, and a few of them were even said to be from before Lady Hiyori was born. 
+
+Even then, you notice that there are still quite a sizable amount of empty spaces, presumably to make way for other artworks in the future.
+
+@option_painting
+
+- @paint_1: bg_1
+- @paint_2: bg_2
+- @paint_3: bg_3
+- @paint_4: A framed image from Hiyori's childhood days.
+- @do_else_paint: Do something else.
+
+@paint_1
+view-if: not paint_chosen
+on-arrival: paint_chosen = 1
+go-to: option_painting
+
+(. . .)
+
+@paint_2
+view-if: not paint_chosen
+on-arrival: paint_chosen = 1
+go-to: option_painting
+
+(. . .)
+
+@paint_3
+view-if: not paint_chosen
+on-arrival: paint_chosen = 1
+go-to: option_painting
+
+(. . .)
+
+@paint_4
+view-if: not paint_chosen
+on-arrival: paint_chosen = 1
+set-bg: img/renalie_childhood.png
+go-to: option_painting
+
+(. . .)
+
+
+@do_else_paint
+new-page: true
+go-to: thinking_options
+
+= A Quiet Evening
+
+[? if not option_2_seen: You notice that the sky outside is already becoming a darker shade of blue. ?]
+
+@song
+max-visits: 1
+on-arrival: song_seen = 1; option_2_seen = 1 if ((painting_seen) or (intro_seen))
+go-to: option_song
+
+(.... stuff about songs and recordings ...)
+
+@option_song
+
+- @song_1: A soothing piano instrumental from Nocturnia.
+- @song_2: A traditional piece from the Renalie family's musical records.
+- @song_3: An energetic orchestral track from Theralux's <span class="tooltip-text" title="Half-human half-butterfly folks."><i>Lepidopterans</i></span>.
+
+@song_1
+view-if: not song_chosen
+new-page: true
+on-arrival: {!
+song_chosen = 1;
+window.playGameAudio('music/dadar_intro.mp3', loop = true);
+!}
+go-to: thinking_options
+
+= A Quiet Evening
+
+[? if not option_2_seen: You notice that the sky outside is already becoming a darker shade of blue. ?]
+
+@song_2
+view-if: not song_chosen
+new-page: true
+on-arrival: {!
+song_chosen = 1;
+window.playGameAudio('music/hiyori_intro.mp3', loop = true);
+!}
+go-to: thinking_options
+
+= A Quiet Evening
+
+[? if not option_2_seen: You notice that the sky outside is already becoming a darker shade of blue. ?]
+
+@song_3
+view-if: not song_chosen
+new-page: true
+on-arrival: {!
+song_chosen = 1;
+window.playGameAudio('music/vanessa_intro.mp3', loop = true);
+!}
+go-to: thinking_options
+
+= A Quiet Evening
+
+[? if not option_2_seen: You notice that the sky outside is already becoming a darker shade of blue. ?]
+
+@intro_self
+max-visits: 1
+on-arrival: intro_seen = 1; option_2_seen = 1 if ((song_seen) or (painting_seen))
+go-to: option_intro
+
+(....)
+
+@option_intro
+
+- @opt_1_intro: (text opt 1)
+- @do_else_intro: Do something else.
+
+@opt_1_intro
+max-visits: 1
+go-to: option_intro
+
+
+
+@do_else_intro
+new-page: true
+go-to: thinking_options
+
+= A Quiet Evening
+
+[? if not option_2_seen: You notice that the sky outside is already becoming a darker shade of blue. ?]
+
+
+@prepare
+view-if: painting_seen and intro_seen and song_seen
+
+(....)
